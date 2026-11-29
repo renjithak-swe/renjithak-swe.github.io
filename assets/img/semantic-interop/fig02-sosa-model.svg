@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-label="SOSA/SSN observation model diagram">
+  <title>SOSA/SSN Observation Model</title>
+  <style>
+    @keyframes draw { from { stroke-dashoffset: 420 } to { stroke-dashoffset: 0 } }
+    @keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }
+    .obs { animation: fadeIn 0.3s ease 0s forwards; }
+    .ln { stroke-dasharray: 420; stroke-dashoffset: 420; }
+    .l1 { animation: draw 0.45s ease 0.35s forwards; }
+    .l2 { animation: draw 0.45s ease 0.5s forwards; }
+    .l3 { animation: draw 0.45s ease 0.65s forwards; }
+    .l4 { animation: draw 0.45s ease 0.8s forwards; }
+    .l5 { animation: draw 0.45s ease 0.95s forwards; }
+    .nd { opacity: 0; }
+    .n1 { animation: fadeIn 0.4s ease 1.1s forwards; }
+    .n2 { animation: fadeIn 0.4s ease 1.2s forwards; }
+    .n3 { animation: fadeIn 0.4s ease 1.3s forwards; }
+    .n4 { animation: fadeIn 0.4s ease 1.4s forwards; }
+    .n5 { animation: fadeIn 0.4s ease 1.5s forwards; }
+  </style>
+
+  <rect width="760" height="400" fill="#fbfbf7"/>
+
+  <!-- Lines behind boxes -->
+  <line class="ln l1" x1="380" y1="194" x2="100" y2="70" stroke="#2f6332" stroke-width="1.5"/>
+  <line class="ln l2" x1="380" y1="194" x2="660" y2="70" stroke="#2f6332" stroke-width="1.5"/>
+  <line class="ln l3" x1="380" y1="194" x2="75" y2="320" stroke="#2f6332" stroke-width="1.5"/>
+  <line class="ln l4" x1="380" y1="194" x2="685" y2="320" stroke="#2f6332" stroke-width="1.5"/>
+  <line class="ln l5" x1="380" y1="194" x2="380" y2="325" stroke="#2f6332" stroke-width="1.5"/>
+
+  <!-- Observation (center, green) -->
+  <g class="obs">
+    <rect x="305" y="168" width="150" height="52" fill="#2f6332"/>
+    <text x="380" y="199" text-anchor="middle" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="600" fill="white">Observation</text>
+  </g>
+
+  <!-- Feature of Interest -->
+  <g class="nd n1">
+    <rect x="15" y="45" width="170" height="50" fill="white" stroke="#2f6332" stroke-width="1.5"/>
+    <text text-anchor="middle" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">
+      <tspan x="100" y="66">Feature of</tspan>
+      <tspan x="100" dy="15">Interest</tspan>
+    </text>
+  </g>
+
+  <!-- Observable Property -->
+  <g class="nd n2">
+    <rect x="575" y="45" width="170" height="50" fill="white" stroke="#2f6332" stroke-width="1.5"/>
+    <text text-anchor="middle" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">
+      <tspan x="660" y="66">Observable</tspan>
+      <tspan x="660" dy="15">Property</tspan>
+    </text>
+  </g>
+
+  <!-- Sensor -->
+  <g class="nd n3">
+    <rect x="10" y="295" width="130" height="50" fill="white" stroke="#2f6332" stroke-width="1.5"/>
+    <text x="75" y="325" text-anchor="middle" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">Sensor</text>
+  </g>
+
+  <!-- Procedure -->
+  <g class="nd n4">
+    <rect x="620" y="295" width="130" height="50" fill="white" stroke="#2f6332" stroke-width="1.5"/>
+    <text x="685" y="325" text-anchor="middle" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">Procedure</text>
+  </g>
+
+  <!-- Result -->
+  <g class="nd n5">
+    <rect x="285" y="325" width="190" height="50" fill="white" stroke="#2f6332" stroke-width="1.5"/>
+    <text x="380" y="355" text-anchor="middle" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">Result</text>
+  </g>
+
+  <!-- Caption -->
+  <text x="380" y="392" text-anchor="middle" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650">An Observation connects to its Feature of Interest, Observable Property, Sensor, Procedure, and Result.</text>
+</svg>

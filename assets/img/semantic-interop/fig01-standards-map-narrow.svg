@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500" role="img" aria-label="Overview of six environmental data standards in a 2×3 compact grid">
+  <title>Environmental Data Standards Overview (narrow)</title>
+  <style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .c0 { opacity: 0; animation: fadeUp 0.4s ease 0.1s forwards; }
+    .c1 { opacity: 0; animation: fadeUp 0.4s ease 0.2s forwards; }
+    .c2 { opacity: 0; animation: fadeUp 0.4s ease 0.3s forwards; }
+    .c3 { opacity: 0; animation: fadeUp 0.4s ease 0.4s forwards; }
+    .c4 { opacity: 0; animation: fadeUp 0.4s ease 0.5s forwards; }
+    .c5 { opacity: 0; animation: fadeUp 0.4s ease 0.6s forwards; }
+  </style>
+
+  <rect width="480" height="500" fill="#fbfbf7"/>
+
+  <!-- Row 1 -->
+  <g class="c0">
+    <rect x="8" y="8" width="224" height="148" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="8" width="224" height="40" fill="#2f6332"/>
+    <text x="20" y="34" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">QUDT</text>
+    <text x="20" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#4b5650">
+      <tspan x="20" y="62">Quantities, Units, Dimensions</tspan>
+    </text>
+    <text x="20" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="20" y="82">Machine-readable unit</tspan>
+      <tspan x="20" dy="15">definitions</tspan>
+    </text>
+    <text x="20" y="142" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#2a5a93" font-style="italic">What quantity and unit?</text>
+  </g>
+
+  <g class="c1">
+    <rect x="248" y="8" width="224" height="148" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="248" y="8" width="224" height="40" fill="#2f6332"/>
+    <text x="260" y="34" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">SOSA / SSN</text>
+    <text x="260" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#4b5650">
+      <tspan x="260" y="62">Sensor, Observation, Sampling</tspan>
+    </text>
+    <text x="260" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="260" y="82">Observations, sensors,</tspan>
+      <tspan x="260" dy="15">procedures and results</tspan>
+    </text>
+    <text x="260" y="142" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#2a5a93" font-style="italic">How was this observed?</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g class="c2">
+    <rect x="8" y="168" width="224" height="148" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="168" width="224" height="40" fill="#2f6332"/>
+    <text x="20" y="194" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">SKOS</text>
+    <text x="20" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#4b5650">
+      <tspan x="20" y="222">Simple Knowledge Organization</tspan>
+    </text>
+    <text x="20" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="20" y="242">Cross-vocabulary concept</tspan>
+      <tspan x="20" dy="15">mappings with typed relations</tspan>
+    </text>
+    <text x="20" y="302" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#2a5a93" font-style="italic">How do terms relate?</text>
+  </g>
+
+  <g class="c3">
+    <rect x="248" y="168" width="224" height="148" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="248" y="168" width="224" height="40" fill="#2f6332"/>
+    <text x="260" y="194" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">NASA GCMD</text>
+    <text x="260" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#4b5650">
+      <tspan x="260" y="222">Global Change Master Directory</tspan>
+    </text>
+    <text x="260" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="260" y="242">Earth-science keyword</tspan>
+      <tspan x="260" dy="15">hierarchy for discovery</tspan>
+    </text>
+    <text x="260" y="302" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#2a5a93" font-style="italic">How to find datasets?</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g class="c4">
+    <rect x="8" y="328" width="224" height="162" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="328" width="224" height="40" fill="#2f6332"/>
+    <text x="20" y="354" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">CF Conventions</text>
+    <text x="20" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#4b5650">
+      <tspan x="20" y="382">Climate &amp; Forecast Conventions</tspan>
+    </text>
+    <text x="20" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="20" y="402">Standard names, units,</tspan>
+      <tspan x="20" dy="15">coordinates, cell methods</tspan>
+    </text>
+    <text x="20" y="478" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#2a5a93" font-style="italic">How to name variables?</text>
+  </g>
+
+  <g class="c5">
+    <rect x="248" y="328" width="224" height="162" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="248" y="328" width="224" height="40" fill="#2f6332"/>
+    <text x="260" y="354" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">OGC Definitions</text>
+    <text x="260" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#4b5650">
+      <tspan x="260" y="382">OGC Definitions Service</tspan>
+    </text>
+    <text x="260" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="260" y="402">Persistent URIs for</tspan>
+      <tspan x="260" dy="15">geospatial definitions</tspan>
+    </text>
+    <text x="260" y="478" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="9.5" fill="#2a5a93" font-style="italic">How to reference concepts?</text>
+  </g>
+</svg>
