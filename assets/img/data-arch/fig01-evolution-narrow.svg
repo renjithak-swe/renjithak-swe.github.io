@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" role="img" aria-label="Data architecture evolution: Data Warehouse (1990s–2010s), Data Lake (2010s), Lakehouse (2015–present)">
+  <title>Data Architecture Evolution (narrow)</title>
+  <style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(5px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .c0 { opacity: 0; animation: fadeUp 0.4s ease 0.1s forwards; }
+    .c1 { opacity: 0; animation: fadeUp 0.4s ease 0.3s forwards; }
+    .c2 { opacity: 0; animation: fadeUp 0.4s ease 0.5s forwards; }
+    .ar { opacity: 0; animation: fadeIn 0.3s ease 0.65s forwards; }
+    @media (prefers-reduced-motion: reduce) {
+      .c0, .c1, .c2, .ar { opacity: 1 !important; animation: none !important; }
+    }
+  </style>
+
+  <rect width="480" height="520" fill="#fbfbf7"/>
+
+  <!-- Card 1: Data Warehouse -->
+  <g class="c0">
+    <rect x="8" y="8" width="464" height="130" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="8" width="464" height="38" fill="#2f6332"/>
+    <text x="20" y="33" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="700" fill="white">Data Warehouse</text>
+    <text x="300" y="33" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.75)" font-style="italic">1990s – 2010s</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">
+      <tspan x="20" y="62">Known schema upfront · Transform before load</tspan>
+      <tspan x="20" dy="17">Structured data only · Tight compute + storage</tspan>
+    </text>
+    <text x="20" y="126" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650" font-style="italic">What is true right now?</text>
+  </g>
+
+  <!-- Arrow down -->
+  <g class="ar">
+    <line x1="240" y1="140" x2="240" y2="158" stroke="#2f6332" stroke-width="2"/>
+    <polygon points="235,158 240,166 245,158" fill="#2f6332"/>
+  </g>
+
+  <!-- Card 2: Data Lake -->
+  <g class="c1">
+    <rect x="8" y="168" width="464" height="130" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="168" width="464" height="38" fill="#2f6332"/>
+    <text x="20" y="193" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="700" fill="white">Data Lake</text>
+    <text x="300" y="193" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.75)" font-style="italic">2010s</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">
+      <tspan x="20" y="222">Any format at scale · Store first, decide later</tspan>
+      <tspan x="20" dy="17">Schema-on-read · Cheap — but hard to trust</tspan>
+    </text>
+    <text x="20" y="286" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650" font-style="italic">Can we store everything?</text>
+  </g>
+
+  <!-- Arrow down -->
+  <g class="ar">
+    <line x1="240" y1="300" x2="240" y2="318" stroke="#2f6332" stroke-width="2"/>
+    <polygon points="235,318 240,326 245,318" fill="#2f6332"/>
+  </g>
+
+  <!-- Card 3: Lakehouse -->
+  <g class="c2">
+    <rect x="8" y="328" width="464" height="130" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="328" width="464" height="38" fill="#2f6332"/>
+    <text x="20" y="353" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="700" fill="white">Lakehouse</text>
+    <text x="300" y="353" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="rgba(255,255,255,0.75)" font-style="italic">2015 – present</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11" fill="#1d231f">
+      <tspan x="20" y="382">ACID over object storage · Open table formats</tspan>
+      <tspan x="20" dy="17">Schema + time travel · Batch and streaming</tspan>
+    </text>
+    <text x="20" y="446" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650" font-style="italic">Can we have both?</text>
+  </g>
+</svg>

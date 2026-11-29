@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 740" role="img" aria-label="AI as an operations layer: what the platform must guarantee versus what AI can help with">
+  <title>AI as an Operations Layer (narrow)</title>
+  <style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(5px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hd  { opacity: 0; animation: fadeUp 0.35s ease 0.05s forwards; }
+    .r0a { opacity: 0; animation: fadeUp 0.35s ease 0.1s  forwards; }
+    .r0b { opacity: 0; animation: fadeUp 0.35s ease 0.18s forwards; }
+    .r1a { opacity: 0; animation: fadeUp 0.35s ease 0.26s forwards; }
+    .r1b { opacity: 0; animation: fadeUp 0.35s ease 0.34s forwards; }
+    .r2a { opacity: 0; animation: fadeUp 0.35s ease 0.42s forwards; }
+    .r2b { opacity: 0; animation: fadeUp 0.35s ease 0.50s forwards; }
+    .r3a { opacity: 0; animation: fadeUp 0.35s ease 0.58s forwards; }
+    .r3b { opacity: 0; animation: fadeUp 0.35s ease 0.66s forwards; }
+    .r4a { opacity: 0; animation: fadeUp 0.35s ease 0.74s forwards; }
+    .r4b { opacity: 0; animation: fadeUp 0.35s ease 0.82s forwards; }
+    .r5a { opacity: 0; animation: fadeUp 0.35s ease 0.90s forwards; }
+    .r5b { opacity: 0; animation: fadeUp 0.35s ease 0.98s forwards; }
+    @media (prefers-reduced-motion: reduce) {
+      .hd, .r0a, .r0b, .r1a, .r1b, .r2a, .r2b, .r3a, .r3b, .r4a, .r4b, .r5a, .r5b { opacity: 1 !important; animation: none !important; }
+    }
+  </style>
+
+  <rect width="480" height="740" fill="#fbfbf7"/>
+
+  <!-- Section headers -->
+  <g class="hd">
+    <rect x="8" y="8" width="464" height="34" fill="#2f6332"/>
+    <text x="20" y="30" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">Platform must guarantee</text>
+    <rect x="8" y="374" width="464" height="34" fill="#2a5a93"/>
+    <text x="20" y="396" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="white">AI can help with</text>
+  </g>
+
+  <!-- Platform rows -->
+  <g class="r0a">
+    <rect x="8" y="42" width="464" height="44" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="61" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#1d231f">Transaction consistency</text>
+    <text x="20" y="78" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">ACID commits; no partial writes</text>
+  </g>
+  <g class="r1a">
+    <rect x="8" y="86" width="464" height="44" fill="#f7f9f7" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="105" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#1d231f">Idempotent writes</text>
+    <text x="20" y="122" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Safe retry; no duplicate rows</text>
+  </g>
+  <g class="r2a">
+    <rect x="8" y="130" width="464" height="44" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="149" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#1d231f">Schema enforcement</text>
+    <text x="20" y="166" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Reject non-conforming data at ingest</text>
+  </g>
+  <g class="r3a">
+    <rect x="8" y="174" width="464" height="44" fill="#f7f9f7" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="193" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#1d231f">SCD correctness</text>
+    <text x="20" y="210" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Accurate historical versioning</text>
+  </g>
+  <g class="r4a">
+    <rect x="8" y="218" width="464" height="44" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="237" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#1d231f">Data quality enforcement</text>
+    <text x="20" y="254" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Fail fast on invalid records</text>
+  </g>
+  <g class="r5a">
+    <rect x="8" y="262" width="464" height="44" fill="#f7f9f7" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="281" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#1d231f">Controlled publication</text>
+    <text x="20" y="298" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Human approval; enforced by architecture</text>
+  </g>
+
+  <!-- AI rows -->
+  <g class="r0b">
+    <rect x="8" y="408" width="464" height="44" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="427" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#1d231f">Explain failures, suggest recovery</text>
+    <text x="20" y="444" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Investigate root cause; propose rollback</text>
+  </g>
+  <g class="r1b">
+    <rect x="8" y="452" width="464" height="44" fill="#f7f9f7" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="471" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#1d231f">Generate or review implementation</text>
+    <text x="20" y="488" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Write MERGE logic; flag potential duplicates</text>
+  </g>
+  <g class="r2b">
+    <rect x="8" y="496" width="464" height="44" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="515" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#1d231f">Explain changes, propose fixes</text>
+    <text x="20" y="532" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Analyse impact; generate migration SQL</text>
+  </g>
+  <g class="r3b">
+    <rect x="8" y="540" width="464" height="44" fill="#f7f9f7" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="559" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#1d231f">Suggest transformations and test cases</text>
+    <text x="20" y="576" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Generate MERGE; identify edge cases</text>
+  </g>
+  <g class="r4b">
+    <rect x="8" y="584" width="464" height="44" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="603" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#1d231f">Recommend rules, investigate failures</text>
+    <text x="20" y="620" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Surface anomalies; trace to source</text>
+  </g>
+  <g class="r5b">
+    <rect x="8" y="628" width="464" height="44" fill="#f7f9f7" stroke="#d9ddd3" stroke-width="1"/>
+    <text x="20" y="647" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#1d231f">Prepare and validate before approval</text>
+    <text x="20" y="664" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">Diff check · lineage · quality gates</text>
+  </g>
+</svg>

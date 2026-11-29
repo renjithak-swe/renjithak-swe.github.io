@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500" role="img" aria-label="Medallion architecture: Sources flow into Bronze (raw evidence), Silver (validated meaning), Gold (business-ready), then Consumers">
+  <title>Medallion Architecture (narrow)</title>
+  <style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(5px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes draw {
+      from { stroke-dashoffset: 40; opacity: 0; }
+      to   { stroke-dashoffset: 0;  opacity: 1; }
+    }
+    .s0 { opacity: 0; animation: fadeUp 0.35s ease 0.1s forwards; }
+    .s1 { opacity: 0; animation: fadeUp 0.35s ease 0.25s forwards; }
+    .s2 { opacity: 0; animation: fadeUp 0.35s ease 0.4s forwards; }
+    .s3 { opacity: 0; animation: fadeUp 0.35s ease 0.55s forwards; }
+    .s4 { opacity: 0; animation: fadeUp 0.35s ease 0.7s forwards; }
+    .ln { stroke-dasharray: 40; stroke-dashoffset: 40; opacity: 0; }
+    .ln1 { animation: draw 0.25s ease 0.22s forwards; }
+    .ln2 { animation: draw 0.25s ease 0.37s forwards; }
+    .ln3 { animation: draw 0.25s ease 0.52s forwards; }
+    .ln4 { animation: draw 0.25s ease 0.67s forwards; }
+    @media (prefers-reduced-motion: reduce) {
+      .s0, .s1, .s2, .s3, .s4 { opacity: 1 !important; animation: none !important; }
+      .ln, .ln1, .ln2, .ln3, .ln4 { opacity: 1 !important; animation: none !important; stroke-dashoffset: 0 !important; }
+    }
+  </style>
+
+  <rect width="480" height="500" fill="#fbfbf7"/>
+
+  <!-- SOURCES -->
+  <g class="s0">
+    <rect x="8" y="8" width="464" height="52" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="8" width="6" height="52" fill="#4b5650"/>
+    <text x="22" y="30" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#1d231f">Sources</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650">
+      <tspan x="22" y="47">Operational DBs · APIs · Events · Files</tspan>
+    </text>
+  </g>
+
+  <line x1="240" y1="60" x2="240" y2="76" stroke="#2f6332" stroke-width="1.5" stroke-dasharray="4,3" class="ln ln1"/>
+  <polygon points="235,76 240,84 245,76" fill="#2f6332" opacity="0" class="ln ln1"/>
+
+  <!-- BRONZE -->
+  <g class="s1">
+    <rect x="8" y="86" width="464" height="82" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="86" width="6" height="82" fill="#c27b2a"/>
+    <text x="22" y="108" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#1d231f">Bronze</text>
+    <text x="22" y="124" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650">Preserve the source evidence</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="22" y="144">Raw payload · ingestion timestamp</tspan>
+      <tspan x="22" dy="16">source system · no transformation</tspan>
+    </text>
+    <text x="340" y="108" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#2a5a93" font-style="italic">recoverability</text>
+  </g>
+
+  <line x1="240" y1="168" x2="240" y2="184" stroke="#2f6332" stroke-width="1.5" stroke-dasharray="4,3" class="ln ln2"/>
+  <polygon points="235,184 240,192 245,184" fill="#2f6332" opacity="0" class="ln ln2"/>
+
+  <!-- SILVER -->
+  <g class="s2">
+    <rect x="8" y="194" width="464" height="82" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="194" width="6" height="82" fill="#6b7280"/>
+    <text x="22" y="216" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#1d231f">Silver</text>
+    <text x="22" y="232" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650">Establish reusable meaning</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="22" y="252">Validated · deduplicated · normalised</tspan>
+      <tspan x="22" dy="16">SCD2 historical state</tspan>
+    </text>
+    <text x="340" y="216" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#2a5a93" font-style="italic">reusability</text>
+  </g>
+
+  <line x1="240" y1="276" x2="240" y2="292" stroke="#2f6332" stroke-width="1.5" stroke-dasharray="4,3" class="ln ln3"/>
+  <polygon points="235,292 240,300 245,292" fill="#2f6332" opacity="0" class="ln ln3"/>
+
+  <!-- GOLD -->
+  <g class="s3">
+    <rect x="8" y="302" width="464" height="82" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="302" width="6" height="82" fill="#b8930a"/>
+    <text x="22" y="324" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#1d231f">Gold</text>
+    <text x="22" y="340" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#4b5650">Publish business-ready data</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#1d231f">
+      <tspan x="22" y="360">Named owner · freshness SLA</tspan>
+      <tspan x="22" dy="16">quality requirements · consumer contract</tspan>
+    </text>
+    <text x="340" y="324" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10" fill="#2a5a93" font-style="italic">trust</text>
+  </g>
+
+  <line x1="240" y1="384" x2="240" y2="400" stroke="#2f6332" stroke-width="1.5" stroke-dasharray="4,3" class="ln ln4"/>
+  <polygon points="235,400 240,408 245,400" fill="#2f6332" opacity="0" class="ln ln4"/>
+
+  <!-- CONSUMERS -->
+  <g class="s4">
+    <rect x="8" y="410" width="464" height="80" fill="white" stroke="#d9ddd3" stroke-width="1"/>
+    <rect x="8" y="410" width="6" height="80" fill="#2a5a93"/>
+    <text x="22" y="432" font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#1d231f">Consumers</text>
+    <text font-family="'Overpass','Segoe UI',system-ui,sans-serif" font-size="10.5" fill="#4b5650">
+      <tspan x="22" y="451">BI · ML / AI features · APIs</tspan>
+      <tspan x="22" dy="16">Operational feeds · Regulatory</tspan>
+    </text>
+  </g>
+</svg>
