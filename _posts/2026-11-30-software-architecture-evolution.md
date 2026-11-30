@@ -83,6 +83,7 @@ function aeShow(i,btn){
       '<div><div class="ae-label">What it costs you</div><div class="ae-cost">'+e.cost+'</div></div>'+
     '</div>';
 }
+window.aeShow=aeShow;
 aeShow(0,document.querySelector('.ae-tab'));
 })();
 </script>
@@ -171,6 +172,7 @@ function commShow(mode,btn){
       '<div class="comm-note" style="margin-top:.75rem">Order Service returns immediately after publishing. Each consumer processes at its own pace. A slow Payment Service does not block Order Service or other consumers. The event is retained — if Notifications is down for an hour, it catches up when it recovers.</div>';
   }
 }
+window.commShow=commShow;
 commShow('sync',document.querySelector('.comm-tab'));
 })();
 </script>
