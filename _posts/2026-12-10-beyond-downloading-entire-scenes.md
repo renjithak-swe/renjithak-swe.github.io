@@ -378,5 +378,3 @@ Whether it's Parquet columns or raster tiles, the goal is the same: don't read w
 9. [RFC 9110 – HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html)
 10. [Amazon S3 – GetObject](https://docs.aws.amazon.com/AmazonS3/latest/API/API_GetObject.html)
 11. [Amazon S3 – Checking Object Integrity](https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity-upload.html)
-
-*This article records an investigation from building Blind Spot Observatory. Library behaviour and standards change, so check the current documentation before relying on them.*

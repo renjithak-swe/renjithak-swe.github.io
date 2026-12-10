@@ -61,7 +61,7 @@ layout: default
       <tr><td class="data">2019</td><td>Systems Engineer</td><td>Tata Consultancy Services, for Bank of America</td></tr>
       <tr><td class="data">2021</td><td>Senior Associate, tech lead</td><td>Morgan Stanley</td></tr>
       <tr><td class="data">2023</td><td>Manager, tech lead</td><td>Morgan Stanley</td></tr>
-      <tr><td class="data">2024</td><td>Director, tech lead and project manager</td><td>Morgan Stanley</td></tr>
+      <tr><td class="data">2024 – Jun 2026</td><td>Director, tech lead and project manager</td><td>Morgan Stanley</td></tr>
       <tr class="register-now"><td class="data">2026</td><td>Independent experiments and writing</td><td>In the open</td></tr>
     </tbody>
   </table>
@@ -271,7 +271,7 @@ layout: default
     <div>
       <h3 class="catalogue-title">Earlier, on Hashnode</h3>
       <ul class="catalogue-list">
-        {% for item in site.data.hashnode limit: 3 %}
+        {% for item in site.data.hashnode %}
         <li><a href="{{ item.url }}">{{ item.title }}</a><span class="data">{{ item.date | date: "%b %Y" }}</span></li>
         {% endfor %}
       </ul>
