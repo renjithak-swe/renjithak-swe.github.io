@@ -15,6 +15,12 @@ Those two sound alike, but they're not the same thing. In this post we'll see wh
 
 Let's break it down!
 
+## Contents
+{:.no_toc}
+
+* TOC
+{:toc}
+
 ## The Weighing Scale – A Tiny Thought Experiment
 
 Picture a weighing scale at a clinic. It only goes up to **150 kg**. Anyone heavier still gets a reading of exactly 150.

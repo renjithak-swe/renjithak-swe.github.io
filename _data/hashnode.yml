@@ -18,3 +18,35 @@
   url: https://renjithak.hashnode.dev/streamlining-data-workflows-the-essential-guide-to-apache-airflow
   date: 2024-12-29
   topic: Orchestration
+- title: "Navigating the Medallion Architecture Pipeline"
+  url: https://renjithak.hashnode.dev/crafting-a-seamless-data-journey-navigating-the-medallion-architecture-pipeline
+  date: 2024-12-25
+  topic: Data architecture
+- title: "Vendor Feeds in Client Reference Data Management"
+  url: https://renjithak.hashnode.dev/unlocking-financial-success-the-power-of-vendor-feeds-in-client-reference-data-management
+  date: 2024-12-21
+  topic: Reference data
+- title: "Demystifying Big Data Analytics, Part 4"
+  url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-part-4
+  date: 2023-06-02
+  topic: Apache Spark
+- title: "Demystifying Big Data Analytics with Apache Spark, Part 3"
+  url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-with-apache-spark-part-3
+  date: 2023-05-13
+  topic: Apache Spark
+- title: "Demystifying Big Data Analytics with Apache Spark, Part 2"
+  url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-with-apache-spark-part-2
+  date: 2023-04-16
+  topic: Apache Spark
+- title: "Setting up Apache Spark"
+  url: https://renjithak.hashnode.dev/setting-up-apache-spark
+  date: 2023-04-07
+  topic: Apache Spark
+- title: "Demystifying Big Data Analytics with Apache Spark, Part 1"
+  url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-with-apache-spark-part-1
+  date: 2023-03-30
+  topic: Apache Spark
+- title: "Understanding MapReduce: A Beginner's Guide"
+  url: https://renjithak.hashnode.dev/understanding-mapreduce-a-beginners-guide
+  date: 2023-03-27
+  topic: Big data

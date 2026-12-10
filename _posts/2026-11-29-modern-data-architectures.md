@@ -18,6 +18,12 @@ A fraud detection system reacting in 200 milliseconds needs a different answer t
 
 Let's break it down!
 
+## Contents
+{:.no_toc}
+
+* TOC
+{:toc}
+
 ## A Quick Thought Experiment: The Hospital
 
 Think about a hospital's data needs.

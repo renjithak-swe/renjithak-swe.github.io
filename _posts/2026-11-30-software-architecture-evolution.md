@@ -16,6 +16,12 @@ The interesting thing is that every architectural shift in the last thirty years
 
 ---
 
+## Contents
+{:.no_toc}
+
+* TOC
+{:toc}
+
 ## How the Architecture Changed — and Why
 
 Each era below was driven by a real constraint. Step through them to see what that constraint was, what the architecture gained, and what new problem it introduced.

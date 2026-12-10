@@ -19,6 +19,12 @@ Here's the tricky part: maybe neither is "wrong". A difference between two satel
 
 Let's break it down!
 
+## Contents
+{:.no_toc}
+
+* TOC
+{:toc}
+
 ## Two Photographers – A Tiny Thought Experiment
 
 Think of two friends photographing the same garden.

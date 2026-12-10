@@ -36,6 +36,12 @@ Let's break it down!
 
 ---
 
+## Contents
+{:.no_toc}
+
+* TOC
+{:toc}
+
 ## Two Sensors on a Weather Mast – A Quick Thought Experiment
 
 Think of two temperature sensors mounted on the same weather mast.

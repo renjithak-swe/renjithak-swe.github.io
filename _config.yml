@@ -16,6 +16,7 @@ highlighter: rouge
 kramdown:
   input: GFM
   syntax_highlighter: rouge
+  toc_levels: 2..3
 
 permalink: /writing/:title/
 

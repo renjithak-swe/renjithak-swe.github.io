@@ -22,6 +22,12 @@ And converting between them is not always a neutral operation. Let's break it do
 
 ---
 
+## Contents
+{:.no_toc}
+
+* TOC
+{:toc}
+
 ## First: There Are Three Shapes of Geospatial Data
 
 Before worrying about formats, it helps to understand that geospatial data comes in fundamentally different shapes. Same Bengaluru lake — three representations:
