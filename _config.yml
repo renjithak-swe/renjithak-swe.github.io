@@ -33,6 +33,8 @@ defaults:
     values: { layout: post }
 
 exclude:
+  - CLAUDE.md
+  - WRITING_STYLE.md
   - README.md
   - Gemfile
   - Gemfile.lock
