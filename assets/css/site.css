@@ -33,7 +33,7 @@
   --step-3: clamp(1.9rem, 1.4rem + 2vw, 2.6rem);
   --step-4: clamp(2.3rem, 1.6rem + 3vw, 3.7rem);
   --measure: 66ch;
-  --page: 72rem;
+  --page: clamp(72rem, 90vw, 108rem);
   --radius: 4px;
   --gutter: max(16px, env(safe-area-inset-left, 0px));
   color-scheme: light;
@@ -117,7 +117,7 @@ nav a:hover { text-decoration: underline; }
   position: relative;
   width: min(var(--page), calc(100% - 2 * var(--gutter)));
   margin: clamp(1rem, 3vw, 2.5rem) auto;
-  padding: clamp(1.25rem, 4vw, 3.5rem);
+  padding: clamp(1.25rem, 4vw, 5rem);
   background: var(--sheet);
   color: var(--sheet-ink);
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06), 0 22px 40px -24px rgba(0, 0, 0, 0.6);
