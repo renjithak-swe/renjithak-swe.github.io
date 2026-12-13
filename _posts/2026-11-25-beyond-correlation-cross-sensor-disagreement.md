@@ -1,6 +1,8 @@
 ---
 title: "Beyond Correlation: Diagnosing the Causes of Cross-Sensor Disagreement in Earth Observation"
 description: Sentinel-2 and Landsat looked at the same part of Bengaluru on the same morning and reported different NDVI. I took the difference apart one step at a time to see what explains it, and what doesn't.
+topic: "Earth observation"
+theme: "Data trust & interoperability"
 tags: [earth-observation, data-quality, reproducibility]
 repo: https://github.com/renjithak-swe/cross-sensor-disagreement
 ---

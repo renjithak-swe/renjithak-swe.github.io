@@ -1,0 +1,18 @@
+{% assign all = site.posts | concat: site.data.hashnode %}
+{% assign themes = "Data trust & interoperability|Data platform architecture" | split: "|" %}
+{% for theme in themes %}
+{% assign items = all | where: "theme", theme | sort: "date" | reverse %}
+<div>
+<h{{ include.level }} class="catalogue-title">{{ theme }}</h{{ include.level }}>
+<ul class="catalogue-list">
+  {% for item in items limit: include.limit %}
+  <li>
+    <a href="{{ item.url }}">{{ item.title }}</a>
+    {% if include.limit == 99 and item.description %}<span class="catalogue-desc">{{ item.description }}</span>{% endif %}
+    {% if item.topic %}<span class="data">{{ item.topic }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% if include.link %}<p><a class="more" href="/writing/">All writing</a></p>{% endif %}
+</div>
+{% endfor %}

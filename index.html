@@ -4,10 +4,9 @@ layout: default
 <section class="sheet sheet-hero" aria-labelledby="hero-title">
   <div class="hero-copy">
     <h1 id="hero-title">I build data platforms, and I test when they can be&nbsp;trusted.</h1>
-    <p class="lede">I investigate when data can be trusted to answer the question we ask of it, drawing on nearly seven years of building financial data platforms, most recently as Director and technical lead at Morgan Stanley.</p>
+    <p class="lede">I investigate when data can be trusted to answer the question we ask of it, drawing on nearly seven years of building financial data platforms, most recently as Director and technical lead.</p>
     <p class="actions">
       <a class="action action-primary" href="/writing/beyond-correlation-cross-sensor-disagreement/">Read the experiment</a>
-      <a class="action" href="#work">See the case studies</a>
     </p>
   </div>
 
@@ -34,38 +33,11 @@ layout: default
   </ol>
 </section>
 
-<section class="tray wrap" aria-roledescription="carousel" aria-label="Highlights">
-  <div class="tray-head">
-    <h2 class="tray-title">Highlights</h2>
-    <div class="tray-controls">
-      <button type="button" class="tray-button" id="tray-prev" aria-label="Previous highlight"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <button type="button" class="tray-button" id="tray-next" aria-label="Next highlight"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    </div>
-  </div>
-  <ul class="tray-track" id="tray-track">
-    <li class="tag-label" aria-roledescription="slide"><a href="https://github.com/renjithak-swe/clean-but-unfit"><b><i>Clean but unfit</i></b><span>The code, tests and data behind the experiment.</span><span class="tag-link">Open the repository</span></a></li>
-    <li class="tag-label" aria-roledescription="slide"><a href="#case-platform"><b>One source of truth for client data</b><span>A configuration-driven platform for a whole department.</span><span class="tag-link">Open the sheet</span></a></li>
-    <li class="tag-label" aria-roledescription="slide"><a href="#case-grouping"><b>Grouping clients for a regulator</b><span>Credit exposure tracked per group of connected clients.</span><span class="tag-link">Open the sheet</span></a></li>
-    <li class="tag-label" aria-roledescription="slide"><a href="#recognition"><b>Recognition</b><span>Two Global Technology Excellence Awards in 2025.</span><span class="tag-link">See the awards</span></a></li>
-  </ul>
-  <div class="tray-dots" id="tray-dots" role="group" aria-label="Choose a highlight"></div>
-</section>
-
 <section class="sheet sheet-about" id="about" aria-labelledby="about-title">
   <h2 id="about-title">What I’m exploring, and where it comes from</h2>
   <p class="sheet-intro">I’m interested in what happens when data systems feed automated decisions. A pipeline can run, a dataset can pass validation, and the answer can still be unfit for the decision. I explore how to make these systems more transparent and trustworthy, in small open experiments anyone can check.</p>
-  <table class="register">
-    <caption>Collection record</caption>
-    <thead><tr><th scope="col">From</th><th scope="col">Post</th><th scope="col">Where</th></tr></thead>
-    <tbody>
-      <tr><td class="data">2019</td><td>Systems Engineer</td><td>Tata Consultancy Services, for Bank of America</td></tr>
-      <tr><td class="data">2021</td><td>Senior Associate, tech lead</td><td>Morgan Stanley</td></tr>
-      <tr><td class="data">2023</td><td>Manager, tech lead</td><td>Morgan Stanley</td></tr>
-      <tr><td class="data">2024 – Jun 2026</td><td>Director, tech lead and project manager</td><td>Morgan Stanley</td></tr>
-      <tr class="register-now"><td class="data">2026</td><td>Independent experiments and writing</td><td>In the open</td></tr>
-    </tbody>
-  </table>
-  <p class="sheet-note">Away from work, I sing, paint, and love travelling and meeting people. I speak English, Hindi, Tamil and Malayalam, and I’m learning French.</p>
+  <p>I have spent seven years building enterprise data platforms for financial services, most recently as a technical lead and project manager. Along the way, the part I loved most was mentoring and making technology easy for everyone to understand. Writing is one of the best ways I know to share: I read widely, explain what I learn in plain language, run small experiments to test it, and share what I find, including what didn’t work. I believe knowledge grows when it is shared.</p>
+  <p class="sheet-note">Away from the keyboard, I sing, paint and travel, and I collect conversations in English, Hindi, Tamil and Malayalam. French is next, one clumsy sentence at a time.</p>
 </section>
 
 <section class="sheet sheet-experiments" id="experiments" aria-labelledby="experiments-title">
@@ -91,215 +63,16 @@ layout: default
   </article>
 </section>
 
-<div id="work" class="work">
-  <h2 class="work-title wrap">Case studies from Morgan Stanley</h2>
-  <p class="work-intro wrap">Built with Spark, Databricks, Snowflake, Airflow, Kafka, Java and Python.</p>
-
-  <section class="sheet sheet-case" id="case-platform" aria-labelledby="case-platform-title">
-    <div class="case-main">
-      <h3 id="case-platform-title">One source of truth for client data</h3>
-      <p class="case-problem">Six teams, eight sources, and one client showing up as many records.</p>
-      <figure class="specimen specimen-diagram">
-        <span class="tape tape-a" aria-hidden="true"></span>
-        <svg class="d-wide" viewBox="0 0 460 150" role="img" aria-label="Each feed is declared as configuration, workflows are generated from it, data moves from raw to cleaned layers, and entity matching gives one ID per client.">
-          <defs><marker id="arrow-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
-          <g class="d-edge"><line x1="100" y1="46" x2="118" y2="46" marker-end="url(#arrow-flow)"/><line x1="220" y1="46" x2="238" y2="46" marker-end="url(#arrow-flow)"/><line x1="340" y1="46" x2="358" y2="46" marker-end="url(#arrow-flow)"/></g>
-          <rect class="d-node" x="0" y="18" width="100" height="56"/><text class="d-label" x="50" y="42" text-anchor="middle">Feed</text><text class="d-label" x="50" y="60" text-anchor="middle">config</text>
-          <rect class="d-node" x="120" y="18" width="100" height="56"/><text class="d-label" x="170" y="42" text-anchor="middle">Generated</text><text class="d-label" x="170" y="60" text-anchor="middle">workflows</text>
-          <rect class="d-node" x="240" y="18" width="100" height="56"/><text class="d-label" x="290" y="42" text-anchor="middle">Raw to</text><text class="d-label" x="290" y="60" text-anchor="middle">cleaned</text>
-          <rect class="d-node d-node-key" x="360" y="18" width="100" height="56"/><text class="d-label" x="410" y="42" text-anchor="middle">One ID</text><text class="d-label" x="410" y="60" text-anchor="middle">per client</text>
-          <text class="d-note" x="50" y="100" text-anchor="middle">YAML, one</text><text class="d-note" x="50" y="118" text-anchor="middle">per source</text>
-          <text class="d-note" x="170" y="100" text-anchor="middle">Spring Boot,</text><text class="d-note" x="170" y="118" text-anchor="middle">Python, Airflow</text>
-          <text class="d-note" x="290" y="100" text-anchor="middle">Databricks,</text><text class="d-note" x="290" y="118" text-anchor="middle">Snowflake</text>
-          <text class="d-note" x="410" y="100" text-anchor="middle">entity</text><text class="d-note" x="410" y="118" text-anchor="middle">matching</text>
-        </svg>
-        <svg class="d-narrow" viewBox="0 0 300 330" role="img" aria-label="Each feed is declared as configuration, workflows are generated from it, data moves from raw to cleaned layers, and entity matching gives one ID per client.">
-          <defs><marker id="arrow-flow-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
-          <g class="d-edge"><line x1="150" y1="64" x2="150" y2="84" marker-end="url(#arrow-flow-n)"/><line x1="150" y1="148" x2="150" y2="168" marker-end="url(#arrow-flow-n)"/><line x1="150" y1="232" x2="150" y2="252" marker-end="url(#arrow-flow-n)"/></g>
-          <rect class="d-node" x="20" y="4" width="260" height="60"/><text class="d-label" x="150" y="30" text-anchor="middle">Feed config</text><text class="d-note" x="150" y="50" text-anchor="middle">YAML, one per source</text>
-          <rect class="d-node" x="20" y="88" width="260" height="60"/><text class="d-label" x="150" y="114" text-anchor="middle">Generated workflows</text><text class="d-note" x="150" y="134" text-anchor="middle">Spring Boot, Python, Airflow</text>
-          <rect class="d-node" x="20" y="172" width="260" height="60"/><text class="d-label" x="150" y="198" text-anchor="middle">Raw to cleaned</text><text class="d-note" x="150" y="218" text-anchor="middle">Databricks, Snowflake</text>
-          <rect class="d-node d-node-key" x="20" y="256" width="260" height="60"/><text class="d-label" x="150" y="282" text-anchor="middle">One ID per client</text><text class="d-note" x="150" y="302" text-anchor="middle">entity matching</text>
-        </svg>
-      </figure>
-    </div>
-    <div class="case-side">
-      <div class="label-block">
-        <p class="label-name">Client data platform</p>
-        <dl class="fields">
-          <div><dt>Period</dt><dd class="data">2024–2026</dd></div>
-          <div><dt>Role</dt><dd>Tech lead and project manager</dd></div>
-          <div><dt>Team</dt><dd>9 engineers, 6 partner teams</dd></div>
-        </dl>
-      </div>
-      <ol class="slips" aria-label="Results">
-        <li class="slip"><span class="slip-mark">result</span> 8 sources onboarded in 5 months.</li>
-        <li class="slip"><span class="slip-mark">result</span> 50% processing efficiency gain, from profiling and optimising the pipeline code.</li>
-        <li class="slip"><span class="slip-mark">result</span> No open production tickets for a year.</li>
-      </ol>
-      <details class="notes">
-        <summary>Field notes: how I designed and delivered it</summary>
-        <p><b>Engineering.</b> I designed the configuration-driven framework, so new sources are added by writing configuration, not code. Then I led the team that built the pipeline on Azure, Databricks and Snowflake.</p>
-        <p><b>Delivery.</b> I merged six teams’ workflows into one onboarding model, ran two-week sprints, and reported to Executive and Managing Directors every two weeks.</p>
-      </details>
-    </div>
-  </section>
-
-  <section class="sheet sheet-case" id="case-grouping" aria-labelledby="case-grouping-title">
-    <div class="case-main">
-      <h3 id="case-grouping-title">Grouping clients for a regulator</h3>
-      <p class="case-problem">Hong Kong’s regulator (the HKMA) required credit exposure to be tracked per group of connected clients.</p>
-      <figure class="specimen specimen-diagram">
-        <span class="tape tape-a" aria-hidden="true"></span>
-        <svg class="d-wide" viewBox="0 0 460 210" role="img" aria-label="Clients that share an owner are grouped, and exposure is summed and checked against a limit per group.">
-          <defs>
-            <marker id="arrow-group" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
-          </defs>
-          <g class="d-edge">
-            <line x1="58" y1="40" x2="150" y2="70"/><line x1="58" y1="80" x2="150" y2="76"/><line x1="58" y1="120" x2="150" y2="82"/>
-            <line x1="58" y1="160" x2="150" y2="150"/><line x1="58" y1="195" x2="150" y2="156"/>
-            <line x1="250" y1="76" x2="316" y2="102" marker-end="url(#arrow-group)"/><line x1="250" y1="153" x2="316" y2="120" marker-end="url(#arrow-group)"/>
-          </g>
-          <g class="d-clients"><circle cx="46" cy="40" r="12"/><circle cx="46" cy="80" r="12"/><circle cx="46" cy="120" r="12"/><circle cx="46" cy="160" r="12"/><circle cx="46" cy="195" r="12"/></g>
-          <text class="d-note" x="8" y="20">clients</text>
-          <rect class="d-node" x="150" y="56" width="100" height="40"/><text class="d-label" x="200" y="81" text-anchor="middle">Group A</text>
-          <rect class="d-node" x="150" y="133" width="100" height="40"/><text class="d-label" x="200" y="158" text-anchor="middle">Group B</text>
-          <rect class="d-node d-node-key" x="318" y="88" width="134" height="48"/>
-          <text class="d-label" x="385" y="108" text-anchor="middle">Exposure vs</text><text class="d-label" x="385" y="126" text-anchor="middle">limit per group</text>
-          <text class="d-note" x="284" y="80" text-anchor="middle">sum</text>
-        </svg>
-        <svg class="d-narrow" viewBox="0 0 300 300" role="img" aria-label="Clients that share an owner are grouped, and exposure is summed and checked against a limit per group.">
-          <defs><marker id="arrow-group-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
-          <text class="d-note" x="150" y="16" text-anchor="middle">clients</text>
-          <g class="d-edge"><line x1="40" y1="52" x2="80" y2="110"/><line x1="90" y1="52" x2="85" y2="110"/><line x1="140" y1="52" x2="90" y2="110"/><line x1="200" y1="52" x2="215" y2="110"/><line x1="255" y1="52" x2="220" y2="110"/>
-            <line x1="85" y1="150" x2="140" y2="210" marker-end="url(#arrow-group-n)"/><line x1="215" y1="150" x2="160" y2="210" marker-end="url(#arrow-group-n)"/></g>
-          <g class="d-clients"><circle cx="40" cy="40" r="12"/><circle cx="90" cy="40" r="12"/><circle cx="140" cy="40" r="12"/><circle cx="200" cy="40" r="12"/><circle cx="255" cy="40" r="12"/></g>
-          <rect class="d-node" x="35" y="110" width="100" height="40"/><text class="d-label" x="85" y="135" text-anchor="middle">Group A</text>
-          <rect class="d-node" x="165" y="110" width="100" height="40"/><text class="d-label" x="215" y="135" text-anchor="middle">Group B</text>
-          <text class="d-note" x="150" y="190" text-anchor="middle">sum</text>
-          <rect class="d-node d-node-key" x="60" y="214" width="180" height="56"/><text class="d-label" x="150" y="238" text-anchor="middle">Exposure vs</text><text class="d-label" x="150" y="257" text-anchor="middle">limit per group</text>
-        </svg>
-        <figcaption>Clients with the same owner form a group. Exposure is summed per group and checked against its limit.</figcaption>
-      </figure>
-    </div>
-    <div class="case-side">
-      <div class="label-block">
-        <p class="label-name">Single Counterparty Grouping</p>
-        <dl class="fields">
-          <div><dt>Period</dt><dd class="data">2021–2023</dd></div>
-          <div><dt>Role</dt><dd>Tech lead</dd></div>
-          <div><dt>Team</dt><dd>12 engineers, 5 partner teams</dd></div>
-        </dl>
-      </div>
-      <ol class="slips" aria-label="Results">
-        <li class="slip"><span class="slip-mark">result</span> Live inside account opening.</li>
-        <li class="slip"><span class="slip-mark">result</span> 50%+ less manual effort after the approvals were automated.</li>
-        <li class="slip"><span class="slip-mark">result</span> Operations Technology Award, 2022.</li>
-      </ol>
-      <details class="notes">
-        <summary>Field notes: how I designed and delivered it</summary>
-        <p><b>Engineering.</b> My team built the grouping engine and approval workflow inside account opening, and I led its design. I also led the automation of approvals as event-driven Spring Boot and Kafka services.</p>
-        <p><b>Delivery.</b> I coordinated the frontend, QA, production engineering, workflow-platform and client teams, and owned the cutover, rollback and go-live.</p>
-      </details>
-    </div>
-  </section>
-
-  <section class="sheet sheet-case" id="case-modernisation" aria-labelledby="case-modernisation-title">
-    <div class="case-main">
-      <h3 id="case-modernisation-title">From five months to three weeks</h3>
-      <p class="case-problem">Adding one onboarding field took months on an undocumented legacy platform.</p>
-      <figure class="specimen specimen-diagram">
-        <span class="tape tape-a" aria-hidden="true"></span>
-        <svg class="d-wide" viewBox="0 0 460 128" role="img" aria-label="Time to deliver one onboarding field fell from about 19.5 weeks to about 2.5 weeks, drawn to scale.">
-          <text class="d-note" x="0" y="31">Before</text>
-          <rect class="d-bar d-bar-before" x="66" y="14" width="300" height="24"/>
-          <text class="d-label" x="374" y="31">4–5 months</text>
-          <text class="d-note" x="0" y="79">After</text>
-          <rect class="d-bar d-bar-after" x="66" y="62" width="38" height="24"/>
-          <text class="d-label" x="112" y="79">2–3 weeks</text>
-          <text class="d-note" x="66" y="118">drawn to scale at midpoints: 19.5 vs 2.5 weeks</text>
-        </svg>
-        <svg class="d-narrow" viewBox="0 0 300 170" role="img" aria-label="Time to deliver one onboarding field fell from about 19.5 weeks to about 2.5 weeks, drawn to scale.">
-          <text class="d-note" x="0" y="18">Before: 4–5 months</text>
-          <rect class="d-bar d-bar-before" x="0" y="26" width="290" height="22"/>
-          <text class="d-note" x="0" y="84">After: 2–3 weeks</text>
-          <rect class="d-bar d-bar-after" x="0" y="92" width="37" height="22"/>
-          <text class="d-note" x="0" y="146">drawn to scale at midpoints:</text>
-          <text class="d-note" x="0" y="164">19.5 vs 2.5 weeks</text>
-        </svg>
-      </figure>
-    </div>
-    <div class="case-side">
-      <div class="label-block">
-        <p class="label-name">Account onboarding</p>
-        <dl class="fields">
-          <div><dt>Period</dt><dd class="data">2023–2024</dd></div>
-          <div><dt>Role</dt><dd>Tech lead</dd></div>
-          <div><dt>Scope</dt><dd>Several business units</dd></div>
-        </dl>
-      </div>
-      <ol class="slips" aria-label="Results">
-        <li class="slip"><span class="slip-mark">result</span> About 8× faster delivery per field.</li>
-        <li class="slip"><span class="slip-mark">result</span> New services set up in 5 minutes instead of 1–2 days.</li>
-        <li class="slip"><span class="slip-mark">result</span> 40+ services built with the setup tool I wrote.</li>
-      </ol>
-      <details class="notes">
-        <summary>Field notes: how I designed and delivered it</summary>
-        <p><b>Engineering.</b> I designed the target microservice architecture and migration plan. Separately, I built Pipex Initializer, a tool that creates new microservices from one standard template.</p>
-        <p><b>Delivery.</b> I traced the delay to missing test dependencies and hard-to-debug code, then agreed a plan: new requests first, the full platform after.</p>
-      </details>
-    </div>
-  </section>
-</div>
-
 <section class="sheet sheet-catalogue" id="writing" aria-labelledby="writing-title">
   <h2 id="writing-title">Making tech concepts easier</h2>
   <div class="catalogue">
-    <div>
-      <h3 class="catalogue-title">Latest</h3>
-      {% if site.posts.size > 0 %}
-      <ul class="catalogue-list">
-        {% for post in site.posts limit: 5 %}
-        <li><a href="{{ post.url }}">{{ post.title }}</a><span class="data">{{ post.date | date: "%-d %b %Y" }}</span></li>
-        {% endfor %}
-      </ul>
-      <p><a class="more" href="/writing/">All writing</a></p>
-      {% else %}
-      <p class="empty">A new article is on its way. Subscribe via <a href="/feed.xml">RSS</a>.</p>
-      {% endif %}
-    </div>
-    <div>
-      <h3 class="catalogue-title">Earlier, on Hashnode</h3>
-      <ul class="catalogue-list">
-        {% for item in site.data.hashnode limit: 5 %}
-        <li><a href="{{ item.url }}">{{ item.title }}</a><span class="data">{{ item.date | date: "%-d %b %Y" }}</span></li>
-        {% endfor %}
-      </ul>
-      <p><a class="more" href="/writing/#hashnode">All writing</a></p>
-    </div>
+    {% include writing-themes.html level=3 limit=5 link=true %}
   </div>
 </section>
 
-<section class="sheet sheet-accessions" id="recognition" aria-labelledby="recognition-title">
-  <h2 id="recognition-title">Awards</h2>
-  <table class="register">
-    <caption class="visually-hidden">Awards by year</caption>
-    <thead><tr><th scope="col">Year</th><th scope="col">Award</th><th scope="col">For</th></tr></thead>
-    <tbody>
-      <tr><td class="data">2025</td><td>Global Technology Excellence Award: Strengthen Resilience</td><td>A reusable data ingestion framework, Morgan Stanley</td></tr>
-      <tr><td class="data">2025</td><td>Global Technology Excellence Award: Talent Development</td><td>Running the Data Engineering Club in Asia, Morgan Stanley</td></tr>
-      <tr><td class="data">2025</td><td>GenAI Hackathon, shortlisted for the final round</td><td>A proof of concept that reads customer-onboarding documents; later a funded production project</td></tr>
-      <tr><td class="data">2022</td><td>Operations Technology Award: Taking Ownership</td><td>Single Counterparty Grouping, Morgan Stanley</td></tr>
-      <tr><td class="data">2022</td><td>Key Contributor, Squad Shoutouts</td><td>Morgan Stanley</td></tr>
-      <tr><td class="data">2021</td><td>Java Olympics Champion</td><td>Morgan Stanley</td></tr>
-      <tr><td class="data">2020</td><td>Special Achievement, On the Spot and Beyond Excellence awards</td><td>Tata Consultancy Services</td></tr>
-    </tbody>
-  </table>
-</section>
-
 <section class="sheet sheet-contact" id="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">Working on trustworthy data, or shipping a data platform?</h2>
-  <p class="sheet-intro">I’m open to collaborating on open work about trustworthy data and AI, and to senior data engineering and technical program management roles.</p>
+  <h2 id="contact-title">Working on trustworthy data?</h2>
+  <p class="sheet-intro">I collaborate on open work about trustworthy data and AI. If you’re working on something similar, I would love to get in touch.</p>
   <dl class="fields fields-contact">
     <div><dt>Email</dt><dd><a href="mailto:{{ site.links.email }}">{{ site.links.email }}</a></dd></div>
     <div><dt>LinkedIn</dt><dd><a href="{{ site.links.linkedin }}">in/renjitha-k</a></dd></div>
@@ -307,48 +80,3 @@ layout: default
     <div><dt>Résumé</dt><dd>On request by email</dd></div>
   </dl>
 </section>
-
-<script>
-  (function () {
-    var track = document.getElementById("tray-track");
-    var prev = document.getElementById("tray-prev");
-    var next = document.getElementById("tray-next");
-    var dotsBox = document.getElementById("tray-dots");
-    if (!track) return;
-    var packets = Array.prototype.slice.call(track.children);
-    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var dots = packets.map(function (packet, index) {
-      var dot = document.createElement("button");
-      dot.type = "button";
-      dot.className = "tray-dot";
-      dot.setAttribute("aria-label", "Show highlight " + (index + 1) + " of " + packets.length);
-      dot.addEventListener("click", function () { scrollToPacket(index); });
-      dotsBox.appendChild(dot);
-      return dot;
-    });
-    function scrollToPacket(index) {
-      var target = packets[Math.max(0, Math.min(index, packets.length - 1))];
-      track.scrollTo({ left: target.offsetLeft - track.offsetLeft, behavior: reduceMotion ? "auto" : "smooth" });
-    }
-    function currentIndex() {
-      var left = track.scrollLeft, best = 0;
-      packets.forEach(function (packet, index) {
-        if (Math.abs(packet.offsetLeft - track.offsetLeft - left) < Math.abs(packets[best].offsetLeft - track.offsetLeft - left)) best = index;
-      });
-      return best;
-    }
-    function update() {
-      var scrollable = track.scrollWidth > track.clientWidth + 2;
-      track.closest(".tray").classList.toggle("is-scrollable", scrollable);
-      var index = currentIndex();
-      dots.forEach(function (dot, i) { dot.setAttribute("aria-current", String(i === index)); });
-      prev.disabled = track.scrollLeft <= 2;
-      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
-    }
-    prev.addEventListener("click", function () { scrollToPacket(currentIndex() - 1); });
-    next.addEventListener("click", function () { scrollToPacket(currentIndex() + 1); });
-    track.addEventListener("scroll", function () { window.requestAnimationFrame(update); }, { passive: true });
-    window.addEventListener("resize", update);
-    update();
-  })();
-</script>

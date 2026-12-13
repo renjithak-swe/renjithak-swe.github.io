@@ -1,6 +1,8 @@
 ---
 title: "Software Architecture: Why Complexity Always Moves, Never Disappears"
 description: From monoliths to microservices to event-driven systems to AI agents — a walkthrough of what actually changed, what didn't, and how to decide.
+topic: "Software architecture"
+theme: "Data platform architecture"
 tags: [architecture, microservices, distributed-systems, software-engineering]
 ---
 

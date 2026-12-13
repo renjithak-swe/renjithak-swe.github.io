@@ -1,6 +1,8 @@
 ---
 title: "One Earth, Many Representations: Why Geospatial Data Needs More Than One Format"
 description: GeoTIFF, COG, Zarr, NetCDF, GeoParquet, GeoJSON and STAC each solve a different problem. Here is what happens when you need all of them in the same platform — and what actually gets lost when you convert between them.
+topic: "Geospatial formats"
+theme: "Data trust & interoperability"
 tags: [geospatial, earth-observation, data-engineering, cloud-native-geo]
 ---
 

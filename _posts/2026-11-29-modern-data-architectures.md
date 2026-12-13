@@ -1,6 +1,8 @@
 ---
 title: "Modern Data Architecture: What Each Pattern Was Built to Solve"
 description: From batch ETL to streaming lakehouses to AI-native platforms — a walkthrough of how these patterns evolved, what problem each one solves, and how they fit together in a real platform.
+topic: "Data architecture"
+theme: "Data platform architecture"
 tags: [data-engineering, architecture, streaming, lakehouses]
 ---
 

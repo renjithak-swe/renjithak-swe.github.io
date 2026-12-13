@@ -1,6 +1,8 @@
 ---
 title: "A Dataset Can Be Clean and Still Be Wrong for Your Question"
 description: Quality checks tell you whether data is well-formed, not whether it can answer your question. Here's a real example, with code.
+topic: "Data quality"
+theme: "Data trust & interoperability"
 tags: [data-quality, data-engineering]
 repo: https://github.com/renjithak-swe/clean-but-unfit
 ---

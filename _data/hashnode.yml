@@ -2,51 +2,64 @@
   url: https://renjithak.hashnode.dev/scaling-redis-sentinel-vs-cluster-what-you-need-to-know
   date: 2025-03-31
   topic: Redis
+  theme: "Data platform architecture"
 - title: "Redis as a Cache, a Database and a Message Queue"
   url: https://renjithak.hashnode.dev/unlocking-the-power-of-redis-cache-database-and-message-queue
   date: 2025-03-16
   topic: Redis
+  theme: "Data platform architecture"
 - title: "Data Pipelines with Delta Lake"
   url: https://renjithak.hashnode.dev/transform-your-data-strategy-mastering-pipelines-with-delta-lake
   date: 2025-02-23
   topic: Delta Lake
+  theme: "Data platform architecture"
 - title: "Slowly Changing Dimensions, Explained with Vendor Feeds"
   url: https://renjithak.hashnode.dev/mastering-slowly-changing-dimensions-scd-a-guide-using-vendor-feeds
   date: 2025-01-18
   topic: Data modelling
+  theme: "Data platform architecture"
 - title: "Apache Airflow for Data Workflows"
   url: https://renjithak.hashnode.dev/streamlining-data-workflows-the-essential-guide-to-apache-airflow
   date: 2024-12-29
   topic: Orchestration
+  theme: "Data platform architecture"
 - title: "Navigating the Medallion Architecture Pipeline"
   url: https://renjithak.hashnode.dev/crafting-a-seamless-data-journey-navigating-the-medallion-architecture-pipeline
   date: 2024-12-25
   topic: Data architecture
+  theme: "Data platform architecture"
 - title: "Vendor Feeds in Client Reference Data Management"
   url: https://renjithak.hashnode.dev/unlocking-financial-success-the-power-of-vendor-feeds-in-client-reference-data-management
   date: 2024-12-21
   topic: Reference data
+  theme: "Data platform architecture"
 - title: "Demystifying Big Data Analytics, Part 4"
   url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-part-4
   date: 2023-06-02
   topic: Apache Spark
+  theme: "Data platform architecture"
 - title: "Demystifying Big Data Analytics with Apache Spark, Part 3"
   url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-with-apache-spark-part-3
   date: 2023-05-13
   topic: Apache Spark
+  theme: "Data platform architecture"
 - title: "Demystifying Big Data Analytics with Apache Spark, Part 2"
   url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-with-apache-spark-part-2
   date: 2023-04-16
   topic: Apache Spark
+  theme: "Data platform architecture"
 - title: "Setting up Apache Spark"
   url: https://renjithak.hashnode.dev/setting-up-apache-spark
   date: 2023-04-07
   topic: Apache Spark
+  theme: "Data platform architecture"
 - title: "Demystifying Big Data Analytics with Apache Spark, Part 1"
   url: https://renjithak.hashnode.dev/demystifying-big-data-analytics-with-apache-spark-part-1
   date: 2023-03-30
   topic: Apache Spark
+  theme: "Data platform architecture"
 - title: "Understanding MapReduce: A Beginner's Guide"
   url: https://renjithak.hashnode.dev/understanding-mapreduce-a-beginners-guide
   date: 2023-03-27
   topic: Big data
+  theme: "Data platform architecture"

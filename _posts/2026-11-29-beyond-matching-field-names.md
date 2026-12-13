@@ -1,6 +1,8 @@
 ---
 title: "Beyond Matching Field Names: Semantic Interoperability in Environmental Data"
 description: Three sensors report temperature. Same units. Same region. But are they measuring the same thing? A look at QUDT, SOSA/SSN, SKOS, NASA GCMD, CF Conventions and OGC Definitions.
+topic: "Interoperability"
+theme: "Data trust & interoperability"
 tags: [data-engineering, earth-observation, standards, interoperability]
 ---
 

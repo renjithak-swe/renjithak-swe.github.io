@@ -1,6 +1,8 @@
 ---
 title: "Beyond Downloading Entire Scenes: Rethinking Raster Access in Earth Observation"
 description: My worker downloaded 483 MB of Sentinel-2 imagery to use a 274 × 224 pixel window. Fixing it was about more than speed. It also touched the security boundary and what I could verify about my inputs.
+topic: "Cloud-native geo"
+theme: "Data trust & interoperability"
 tags: [geospatial, earth-observation, data-engineering, cloud-native-geo]
 ---
 
