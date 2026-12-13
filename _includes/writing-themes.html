@@ -1,7 +1,7 @@
 {% assign all = site.posts | concat: site.data.hashnode %}
 {% assign themes = "Data trust & interoperability|Data platform architecture" | split: "|" %}
 {% for theme in themes %}
-{% assign items = all | where: "theme", theme | sort: "date" | reverse %}
+{% assign items = all | where: "theme", theme %}
 <div>
 <h{{ include.level }} class="catalogue-title">{{ theme }}</h{{ include.level }}>
 <ul class="catalogue-list">
